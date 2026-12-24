@@ -143,7 +143,7 @@ narrower options don't make it smaller. A failure is a tool error that says what
 
 ## Licence
 
-Code: AGPL-3.0-or-later or commercial
+Code: AGPL-3.0-or-later
 ([LICENSING.md](https://github.com/maschinenlesbar-org/lebensmittelwarnung-cli/blob/main/LICENSING.md)).
 Data: the content of lebensmittelwarnung.de is copyright-protected, with no open licence. A
 notice may be passed on only unaltered and complete, with the prescribed citation ("Portal
