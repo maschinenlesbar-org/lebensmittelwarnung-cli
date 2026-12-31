@@ -1,0 +1,16 @@
+{
+  "repo": "lebensmittelwarnung-cli",
+  "bin": "lebensmittel",
+  "example": "lebensmittel warnings --limit 5",
+  "documents": "lebensmittelwarnung.de",
+  "de": {
+    "title": "Rückrufe von Lebensmitteln und Produkten",
+    "by": "Bund und Länder",
+    "text": "`lebensmittel` zeigt die aktuellen Rückrufe von lebensmittelwarnung.de für Lebensmittel, Kosmetik und Verbraucherprodukte, auf Wunsch nur für ein Bundesland oder eine Produktart."
+  },
+  "en": {
+    "title": "Recalls of food and products",
+    "by": "Federal and state authorities",
+    "text": "`lebensmittel` shows the current recalls from lebensmittelwarnung.de for food, cosmetics and consumer products, optionally for one state or one type of product."
+  }
+}
